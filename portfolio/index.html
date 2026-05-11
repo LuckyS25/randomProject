@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lucky — Portfolio</title>
+  <meta name="description"
+    content="Lucky's Portfolio — Computer Science Engineer, Web Developer, AI Enthusiast. Explore my projects, skills, and resume.">
+  <meta name="author" content="Lucky">
+  <meta name="keywords" content="Lucky, Portfolio, Web Developer, AI, Projects, Resume">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Nature SVG Background -->
+  <div class="nature-bg">
+    <svg viewBox="0 0 1440 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Sun -->
+      <circle cx="200" cy="80" r="60" fill="#ffe082" opacity="0.9" />
+      <!-- Mountains -->
+      <path d="M0 300 L300 180 L500 260 L700 160 L900 260 L1100 200 L1440 300 Z" fill="#a5d6a7" />
+      <path d="M0 300 L200 220 L400 300 Z" fill="#388e3c" />
+      <path d="M600 300 L800 220 L1000 300 Z" fill="#388e3c" />
+      <!-- Trees -->
+      <rect x="250" y="220" width="10" height="40" fill="#6d4c41" />
+      <polygon points="255,220 240,250 270,250" fill="#388e3c" />
+      <rect x="850" y="220" width="10" height="40" fill="#6d4c41" />
+      <polygon points="855,220 840,250 870,250" fill="#388e3c" />
+    </svg>
+  </div>
+  <!-- Header / Nav -->
+  <header class="site-header glass">
+    <div class="wrap">
+      <div class="brand">
+        <a href="#home" class="logo">Lucky</a>
+      </div>
+      <nav class="main-nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+  <!-- Hero -->
+  <section id="home" class="hero fade-in">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <h1>
+          <span class="wave-emoji">👋</span> Hi, I'm <span class="accent">Lucky</span>
+        </h1>
+        <p class="lead">Computer Science Engineer • Web Developer • AI Enthusiast</p>
+        <div class="hero-ctas">
+          <a class="btn glass" href="#projects"><i class="fas fa-folder-open"></i> View Projects</a>
+          <a class="btn btn-outline glass" href="assets/LuckyResume.pdf" download><i class="fas fa-download"></i> Resume
+          </a>
+        </div>
+      </div>
+      <div class="hero-preview">
+        <div class="device glass tilt">
+          <img src="assets/profile.jpg" alt="Lucky" class="hero-image" loading="lazy" />
+        </div>
+      </div>
+    </div>
+    <!-- 3D Floating Shapes -->
+    <div class="floating-shape shape1"></div>
+    <div class="floating-shape shape2"></div>
+  </section>
+  <!-- SVG Divider -->
+  <svg class="section-divider" viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#e0f7fa" d="M0,80 C480,0 960,160 1440,80 L1440,0 L0,0 Z"></path>
+  </svg>
+  <!-- About -->
+  <section id="about" class="section fade-in glass">
+    <div class="wrap">
+      <h2>About Me</h2>
+      <div class="two-col">
+        <div>
+          <p>
+            I'm Lucky — a Computer Science Engineering student and web developer.<br>
+            I build small, useful apps and experiments using HTML, CSS, JavaScript and frameworks like React.<br>
+            I enjoy combining design and code to create calm, usable experiences (like the Dot Meditation project).
+          </p>
+          <p>
+            I’m interested in machine learning, front-end development, and simple product design that helps people.
+          </p>
+        </div>
+        <div>
+          <ul class="meta-list">
+            <li><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> New Delhi, India</li>
+            <li><i class="fas fa-envelope"></i> <strong>Email:</strong> <a
+                href="mailto:luckysingh250305@gmail.com">luckysingh250305@gmail.com</a></li>
+            <li><i class="fab fa-github"></i> <strong>GitHub:</strong> <a href="https://github.com/LuckyS25"
+                target="_blank" rel="noopener">github.com/LuckyS25</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- SVG Divider -->
+  <svg class="section-divider" viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#fffde7" d="M0,80 C480,0 960,160 1440,80 L1440,0 L0,0 Z"></path>
+  </svg>
+  <!-- Projects -->
+  <section id="projects" class="section alt fade-in glass">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project-card tilt glass">
+          <h3><i class="fas fa-circle"></i> Dot Meditation</h3>
+          <p>A minimal, distraction-free meditation webpage with adjustable dot and fullscreen timer.</p>
+          <div class="tech-tags">
+            <span>HTML</span> <span>CSS</span> <span>JS</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn glass" href="https://LuckyS25.github.io/Dot-meditation/" target="_blank" rel="noopener"><i
+                class="fas fa-external-link-alt"></i> Live</a>
+            <a class="btn btn-outline glass" href="https://github.com/LuckyS25/Dot-meditation" target="_blank"
+              rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </article>
+        <article class="project-card tilt glass">
+          <h3><i class="fas fa-robot"></i> AI Resume Builder</h3>
+          <p>A web app that generates ATS-friendly resumes with customizable templates using AI.</p>
+          <div class="tech-tags">
+            <span>React</span> <span>Node.js</span> <span>Python</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn glass" href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live</a>
+            <a class="btn btn-outline glass" href="#" target="_blank"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- SVG Divider -->
+  <svg class="section-divider" viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#e0f7fa" d="M0,80 C480,0 960,160 1440,80 L1440,0 L0,0 Z"></path>
+  </svg>
+  <!-- Skills -->
+  <section id="skills" class="section fade-in glass">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>
+          <i class="fab fa-html5"></i> HTML &amp; CSS
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div>
+        </li>
+        <li>
+          <i class="fab fa-js"></i> JavaScript (ES6+)
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:85%"></div></div>
+        </li>
+        <li>
+          <i class="fab fa-react"></i> React
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:80%"></div></div>
+        </li>
+        <li>
+          <i class="fab fa-node-js"></i> Node.js
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:75%"></div></div>
+        </li>
+        <li>
+          <i class="fab fa-python"></i> Python &amp; ML
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:70%"></div></div>
+        </li>
+        <li>
+          <i class="fab fa-git-alt"></i> Git &amp; GitHub
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:80%"></div></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <!-- SVG Divider -->
+  <svg class="section-divider" viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#fffde7" d="M0,80 C480,0 960,160 1440,80 L1440,0 L0,0 Z"></path>
+  </svg>
+  <!-- Contact -->
+  <section id="contact" class="section alt fade-in glass">
+    <div class="wrap contact-wrap">
+      <h2>Contact Me</h2>
+      <p>If you'd like to collaborate or have questions, feel free to reach out.</p>
+
+      <form id="contactForm">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn glass"><i class="fas fa-paper-plane"></i> Send Message</button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+
+      <div class="socials">
+        <a href="https://github.com/LuckyS25" target="_blank" rel="noopener" class="social-btn github glass"><i
+            class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/luckysingh25/" target="_blank" rel="noopener" class="social-btn linkedin glass"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:luckysingh250305@gmail.com" class="social-btn email glass"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="site-footer glass">
+    <div class="wrap footer-inner">
+      <div>© 2025 Lucky — All rights reserved.</div>
+      <div>Built with ❤️ by Lucky • <a href="https://github.com/LuckyS25" target="_blank" rel="noopener"><i
+            class="fab fa-github"></i></a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
